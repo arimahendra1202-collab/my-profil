@@ -141,6 +141,15 @@ button {
     cursor: pointer;
 }
 
+/* Zero-Footprint SVG Sprite (Fixes 150px intrinsic gap on iOS WebKit) */
+.svg-sprite {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
 /* Skip Link & Focus Accessibility */
 .skip-link {
     position: absolute;
@@ -342,11 +351,12 @@ button {
 }
 
 .logo {
-    font-family: var(--font-mono);
-    font-size: 1.05rem;
-    font-weight: 700;
+    font-family: var(--font-sans);
+    font-size: 1.08rem;
+    font-weight: 800;
     letter-spacing: -0.03em;
     color: var(--ink);
+    white-space: nowrap;
 }
 
 .logo-accent {
@@ -422,7 +432,7 @@ html[data-theme="light"] .icon-moon { display: block; }
    2. EXECUTIVE SPLIT HERO
    ========================================================================== */
 .hero {
-    padding-top: calc(var(--header-h) + 84px);
+    padding-top: calc(var(--header-h) + 56px);
     padding-bottom: 84px;
     border-bottom: 1px solid var(--hairline);
     position: relative;
@@ -1452,9 +1462,10 @@ html[data-theme="light"] .icon-moon { display: block; }
 }
 
 .footer-logo {
-    font-family: var(--font-mono);
-    font-weight: 700;
-    color: var(--primary);
+    font-family: var(--font-sans);
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    color: var(--ink);
 }
 
 .footer-links {
@@ -1570,13 +1581,24 @@ html[data-theme="light"] .icon-moon { display: block; }
 }
 
 @media (max-width: 600px) {
+    .logo {
+        font-size: 0.98rem;
+    }
+
     .section {
-        padding-block: 72px;
+        padding-block: 64px;
     }
 
     .hero {
-        padding-top: calc(var(--header-h) + 38px);
-        padding-bottom: 64px;
+        padding-top: calc(var(--header-h) + 24px);
+        padding-bottom: 56px;
+    }
+
+    .status-pill {
+        font-size: 0.7rem;
+        line-height: 1.4;
+        padding: 6px 12px;
+        margin-bottom: 16px;
     }
 
     .hero-ctas {
