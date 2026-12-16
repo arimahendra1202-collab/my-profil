@@ -422,7 +422,7 @@ html[data-theme="light"] .icon-moon { display: block; }
    2. EXECUTIVE SPLIT HERO
    ========================================================================== */
 .hero {
-    padding-top: calc(var(--header-h) + 64px);
+    padding-top: calc(var(--header-h) + 84px);
     padding-bottom: 84px;
     border-bottom: 1px solid var(--hairline);
     position: relative;
@@ -617,9 +617,9 @@ html[data-theme="light"] .icon-moon { display: block; }
 
 .portrait-img {
     width: 100%;
-    aspect-ratio: 4 / 4.7;
+    aspect-ratio: 3 / 3.85;
     object-fit: cover;
-    object-position: top center;
+    object-position: center 16%;
     border-radius: var(--radius-lg);
     border: 1px solid var(--hairline);
 }
@@ -733,6 +733,41 @@ html[data-theme="light"] .icon-moon { display: block; }
     display: flex;
     flex-direction: column;
     gap: 14px;
+}
+
+.exec-portrait-card {
+    background-color: var(--surface-1);
+    border: 1px solid var(--hairline-strong);
+    border-radius: var(--radius-lg);
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    box-shadow: var(--shadow-elevated), inset 0 1px 0 var(--specular);
+}
+
+.exec-portrait-img {
+    width: 108px;
+    height: 126px;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--hairline-strong);
+    flex-shrink: 0;
+}
+
+.exec-portrait-info h3 {
+    font-size: 1.06rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-top: 6px;
+    margin-bottom: 4px;
+}
+
+.exec-portrait-info p {
+    font-size: 0.84rem;
+    color: var(--ink-muted);
+    line-height: 1.55;
 }
 
 .pillar-card {
