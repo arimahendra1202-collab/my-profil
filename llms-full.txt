@@ -21,7 +21,7 @@
   - Kios Market Driver: https://play.google.com/store/apps/details?id=com.kiosmarket.driver
 - Commercial Marketplace Web Portal: https://kiosmarketindonesia.id
 - Enterprise Cooperative SaaS: https://koperasi-mandiri-utama-seroja-v2.vercel.app
-- Video Streaming Service: https://kiosdracin.pages.dev
+- Video Streaming Service: https://kiosmovie.my.id
 - GitHub Organization & Repositories: https://github.com/kios-market
 - Personal GitHub: https://github.com/arimahendra1202-collab
 - LinkedIn: https://id.linkedin.com/in/ari-mahendra-326254346
@@ -61,7 +61,7 @@
   - Backend API powered by **Node.js** hosted on an Oracle Cloud Infrastructure (OCI) Linux VPS.
   - Secure connectivity established through **Cloudflare Tunnels (`cf-tunnel`)**, implementing a Zero-Trust network perimeter without exposing open public incoming server ports.
   - Automated AI Ingestion: Integrates Large Language Models (LLMs) to automatically generate structured Indonesian movie synopses and metadata upon content ingestion.
-- Production URL: https://kiosdracin.pages.dev
+- Production URL: https://kiosmovie.my.id
 
 ### 4. Autonomous AI Multi-Gateway Infrastructure
 - Role: Developer & Infrastructure Operator
