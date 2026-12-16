@@ -1,11 +1,11 @@
 User-agent: *
 Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
 
-# Canonical Sitemaps & AI Disclosures
+# Canonical Sitemap
 Sitemap: https://arimahendra.web.id/sitemap.xml
 
-# LLM & AI Search Engine Standards (AEO / GEO)
-# Ground truth data for ChatGPT, Claude, Perplexity, Gemini, and DeepSeek
-# Specification: https://llmstext.org
-llms.txt: https://arimahendra.web.id/llms.txt
-llms-full.txt: https://arimahendra.web.id/llms-full.txt
+# LLM & AI Search Engine Ground Truth (https://llmstext.org)
+# https://arimahendra.web.id/llms.txt
+# https://arimahendra.web.id/llms-full.txt
